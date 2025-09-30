@@ -3289,7 +3289,7 @@ class Mermaid(FencedCodeBlocks):
 
     def tags(self, lexer_name):
         if lexer_name == 'mermaid':
-            return ('<pre class="mermaid-pre"><div class="mermaid">', '</div></pre>')
+            return ('<pre class="mermaid-pre"><div class="mermaid lang-mermaid">', '</div></pre>')
         return super().tags(lexer_name)
 
 
